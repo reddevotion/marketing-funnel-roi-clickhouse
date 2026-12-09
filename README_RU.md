@@ -60,7 +60,7 @@
 ### Структура репозитория
 
 ```text
-maketing_analytics/
+marketing-funnel-roi-clickhouse
 ├── docker-compose.yaml                 # Локальный сервис ClickHouse
 ├── datasets/
 │   └── visits_v1.tsv                   # Обезличенный исходный датасет (скачивается скриптом)
