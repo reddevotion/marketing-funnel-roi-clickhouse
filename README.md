@@ -51,7 +51,7 @@ An end-to-end marketing analytics and DWH project that transforms **1.68M anonym
 
 ### Data Assumptions & Scope
 
-The visit records are from ClickHouse's anonymized Yandex Metrica sample dataset. **Campaign impressions, clicks, and spend are deterministic synthetic data; they are not pulled from advertising accounts.** Revenue is modeled as a fixed **1,500 RUB per macro-conversion**. Therefore campaign CTR/CPC/CAC/ROMI and budget comparisons are illustrative; only traffic and conversion findings are observed in the source dataset. CAC is meaningful for paid sources only; zero spend on non-paid channels should not be interpreted as free acquisition.
+The visit records are from ClickHouse's anonymized Yandex Metrica sample dataset. **Campaign impressions, clicks, and spend are deterministic synthetic data; they are not pulled from advertising accounts.** Revenue is modeled as a fixed **500 RUB per macro-conversion**. Therefore campaign CTR/CPC/CAC/ROMI and budget comparisons are illustrative; only traffic and conversion findings are observed in the source dataset. CAC is meaningful for paid sources only; zero spend on non-paid channels should not be interpreted as free acquisition.
 
 This project currently focuses on ClickHouse. It does not implement a PostgreSQL CRM source, dbt models, or mobile attribution integrations.
 
