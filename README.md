@@ -60,7 +60,7 @@ This project currently focuses on ClickHouse. It does not implement a PostgreSQL
 ### Repository Structure
 
 ```text
-maketing_analytics/
+marketing-funnel-roi-clickhouse/
 ├── docker-compose.yaml                 # Local ClickHouse service
 ├── datasets/
 │   └── visits_v1.tsv                   # Anonymized source dataset (downloaded)
