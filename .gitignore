@@ -1,0 +1,6 @@
+.venv/
+datasets/
+ch_marketing_data/
+.idea/
+.vscode/
+__pycache__/
